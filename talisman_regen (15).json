@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SGS",
+    "GDG",
+    "SGS"
+  ],
+  "key": {
+    "S": "ftmod:blood_shard",
+    "G": "ftmod:gold_dust",
+    "D": "minecraft:golden_apple"
+  },
+  "result": {
+    "id": "ftmod:talisman_regen",
+    "count": 1
+  }
+}

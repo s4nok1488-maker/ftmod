@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "ftmod",
+  "version": "${version}",
+  "name": "FT Events, Spheres & Talismans",
+  "description": "Сфери, талісмани та івенти (метеорит, кривавий місяць, золота година, караван) у стилі FunTime.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ua.ft.ftmod.FtMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
